@@ -447,3 +447,24 @@ button[type="submit"]:hover {
         grid-template-columns: 1fr;
     }
 }
+
+/* Teste */
+.formulario-contato .newsletter {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.formulario-contato .newsletter label {
+    display: inline;
+    margin-top: 0;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.formulario-contato .newsletter input[type="checkbox"] {
+    width: auto;
+    margin: 0;
+    flex-shrink: 0;
+}
