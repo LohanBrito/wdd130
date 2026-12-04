@@ -744,7 +744,7 @@ button[type="submit"]:hover {
     grid-area: cta;
     justify-self: start;
     display: inline-block;
-    background-color: var(--cor-destaque1);
+    background-color: var(--cor-secundaria);
     color: var(--cor-primaria);
     text-decoration: none;
     font-weight: bold;
