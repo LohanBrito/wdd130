@@ -471,4 +471,210 @@ button[type="submit"]:hover {
 
 /* INDEX */
 
-.index div {}
+.index {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.index .index-imagem {
+    display: block;
+    width: 100%;
+    height: 460px;
+    object-fit: cover;
+    filter: brightness(0.65);
+}
+
+.index h1 {
+    position: absolute;
+    top: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 900px;
+    margin: 0;
+    color: var(--cor-destaque2);
+    font-size: 2.5em;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.75);
+    z-index: 10;
+}
+
+/* Formulário */
+
+.index form {
+    position: absolute;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(92%, 780px);
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 10px 14px;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.94);
+    padding: 16px 20px;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    z-index: 10;
+}
+
+.index form label[for="nome"],
+.index form label[for="email"] {
+    display: none;
+
+}
+
+.index form input[type="text"],
+.index form input[type="email"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #888;
+    border-radius: 4px;
+    font-family: var(--fonte-body);
+}
+
+.index form label:has(input[type="checkbox"]) {
+    grid-column: 1 / -1;
+    font-size: 0.88em;
+    color: #222;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.index form button[type="submit"] {
+    padding: 10px 18px;
+    background-color: var(--cor-destaque1);
+    color: var(--cor-destaque2);
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.index form button[type="submit"]:hover {
+    background-color: var(--cor-primaria);
+}
+
+/* Passeio */
+.passeio {
+    max-width: 1100px;
+    margin: 32px auto;
+}
+
+.grid-passeio {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    grid-template-areas:
+        "texto imagem"
+        "cta imagem";
+    gap: 16px 28px;
+    align-items: center;
+    background-color: var(--cor-destaque2);
+    padding: 24px;
+    border-radius: 8px;
+}
+
+.grid-passeio p {
+    grid-area: texto;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.grid-passeio img {
+    grid-area: imagem;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.grid-passeio a {
+    grid-area: cta;
+    justify-self: start;
+    display: inline-block;
+    background-color: var(--cor-primaria);
+    color: var(--cor-destaque2);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 24px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.grid-passeio a:hover {
+    background-color: var(--cor-destaque1);
+}
+
+/* Ofertas */
+.ofertas {
+    max-width: 1100px;
+    margin: 32px auto;
+}
+
+.grid-ofertas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-top: 16px;
+}
+
+.grid-ofertas figure {
+    background-color: var(--cor-destaque2);
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 14px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.grid-ofertas img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.grid-ofertas figcaption {
+    margin-top: 12px;
+    text-align: center;
+    font-weight: bold;
+    color: var(--cor-primaria);
+}
+
+@media (max-width: 768px) {
+    .index .hero-imagem {
+        height: 540px;
+    }
+
+    .index h1 {
+        font-size: 1.75em;
+        top: 18px;
+    }
+
+    .index form {
+        grid-template-columns: 1fr;
+        bottom: 16px;
+        padding: 14px;
+    }
+
+    .grid-passeio {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "texto"
+            "imagem"
+            "cta";
+    }
+
+    .grid-passeio a {
+        justify-self: stretch;
+        text-align: center;
+    }
+
+    .grid-ofertas {
+        grid-template-columns: 1fr;
+    }
+}
