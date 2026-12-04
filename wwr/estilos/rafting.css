@@ -730,6 +730,7 @@ button[type="submit"]:hover {
     margin: 0;
     padding: 0;
     line-height: 1.6;
+    color: var(--cor-primaria);
 }
 
 .grid-passeios img {
