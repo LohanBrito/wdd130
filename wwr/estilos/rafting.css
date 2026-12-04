@@ -510,20 +510,26 @@ button[type="submit"]:hover {
     transform: translateX(-50%);
     width: min(92%, 780px);
     display: grid;
-    grid-template-columns: 1fr 1fr auto;
-    gap: 10px 14px;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 16px;
     align-items: center;
-    background-color: rgba(255, 255, 255, 0.94);
-    padding: 16px 20px;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 18px 22px;
     border-radius: 8px;
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
     z-index: 10;
 }
 
-.index form label[for="nome"],
-.index form label[for="email"] {
-    display: none;
+.index form .campo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
 
+.index form label {
+    font-weight: bold;
+    font-size: 0.92em;
+    color: #222;
 }
 
 .index form input[type="text"],
@@ -537,6 +543,7 @@ button[type="submit"]:hover {
 
 .index form label:has(input[type="checkbox"]) {
     grid-column: 1 / -1;
+    font-weight: normal;
     font-size: 0.88em;
     color: #222;
     display: flex;
@@ -545,18 +552,32 @@ button[type="submit"]:hover {
 }
 
 .index form button[type="submit"] {
-    padding: 10px 18px;
+    grid-column: 1 / -1;
+    justify-self: center;
+    min-width: 220px;
+    padding: 11px 24px;
     background-color: var(--cor-destaque1);
     color: var(--cor-destaque2);
     font-weight: bold;
     border: none;
     border-radius: 4px;
     cursor: pointer;
-    white-space: nowrap;
 }
 
 .index form button[type="submit"]:hover {
     background-color: var(--cor-primaria);
+}
+
+@media (max-width: 768px) {
+    .index form {
+        grid-template-columns: 1fr;
+        bottom: 16px;
+        padding: 14px;
+    }
+
+    .index form button[type="submit"] {
+        width: 100%;
+    }
 }
 
 /* Passeio */
