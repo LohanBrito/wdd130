@@ -803,6 +803,7 @@ button[type="submit"]:hover {
     font-size: 0.94em;
     line-height: 1.5;
     text-align: center;
+    color: var(--cor-primaria);
 }
 
 /* Tabela de passeios */
@@ -831,10 +832,12 @@ button[type="submit"]:hover {
 
 .tabela-passeios tbody tr:nth-child(even) {
     background-color: #f9f9f9;
+    color: var(--cor-primaria);
 }
 
 .tabela-passeios tbody tr:hover {
     background-color: #eef5fc;
+    color: var(--cor-primaria);
 }
 
 /* Responsividade */
