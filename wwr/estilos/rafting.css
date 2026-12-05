@@ -568,6 +568,8 @@ button[type="submit"]:hover {
 
 .index form button[type="submit"]:hover {
     background-color: var(--cor-primaria);
+    color: #fff;
+    /* Teste */
 }
 
 @media (max-width: 768px) {
