@@ -584,6 +584,21 @@ button[type="submit"]:hover {
     }
 }
 
+/* Inclusão do Figure para correção de cor */
+
+figure,
+figure figcaption,
+figure p {
+    color: var(--cor-primaria);
+}
+
+.grid-ofertas figure,
+.grid-ofertas figcaption {
+    color: var(--cor-primaria);
+}
+
+/* Inclusão do Figure para correção de cor */
+
 /* Passeio */
 .passeio {
     max-width: 1100px;
